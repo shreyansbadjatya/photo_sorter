@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "photo-sorter"
+version = "0.1.0"
+description = "Sort photos and videos into year/month folders using EXIF, filename dates, and file timestamps."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [
+  { name = "Author" }
+]
+keywords = ["photos", "media", "organize", "exif", "sorting", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Environment :: Console",
+  "Topic :: Multimedia :: Graphics",
+  "Topic :: Utilities"
+]
+
+[project.scripts]
+photo-sorter = "photo_sorter.sort_photos:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
